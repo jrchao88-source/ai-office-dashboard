@@ -1,4 +1,3 @@
-/* version: idle-still-20261205 */
 :root{
   --ink:#24323f; --muted:#6b7c8c;
   --boss:#e0a526; --adv:#3b82c4; --asst:#8b5cc7; --ceo:#c8423b; --other:#7b8794;
@@ -20,7 +19,9 @@ h1{margin:0;font-size:24px}
   background:#e8481c;color:#fff;font-weight:800;font-size:26px;letter-spacing:4px;
   padding:4px 22px;border-radius:999px;border:3px solid #fff;
   box-shadow:0 0 0 3px #e8481c,0 4px 12px rgba(0,0,0,.25);
+  animation:pulse 2s ease-in-out infinite;
 }
+@keyframes pulse{50%{transform:scale(1.05)}}
 .meta-row{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:4px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin-top:6px;align-items:center}
 .lg{display:inline-flex;align-items:center;gap:5px}
@@ -66,12 +67,13 @@ h1{margin:0;font-size:24px}
 .card.other .desk{background:linear-gradient(#c3cbd3,#9aa5b0);box-shadow:0 3px 0 #6c7782,0 6px 8px rgba(0,0,0,.2)}
 .monitor{position:absolute;left:8px;top:-14px;width:30px;height:20px;background:#2b3744;border-radius:3px;padding:2px}
 .monitor::after{content:"";position:absolute;left:12px;bottom:-4px;width:6px;height:4px;background:#2b3744}
-.screen{width:100%;height:100%;background:#0e1318;border-radius:2px}
-.card.idle .screen{background:#0e1318}
-.card.working .screen{background:#7ad7ff}
+.screen{width:100%;height:100%;background:#25384a;border-radius:2px}
 .kb{position:absolute;left:44px;top:15px;width:34px;height:9px;background:#e8edf2;border-radius:2px;box-shadow:0 1px 0 #8a96a3}
 .mug{position:absolute;right:9px;top:8px;width:8px;height:9px;background:#fff;border-radius:2px 2px 4px 4px;box-shadow:0 1px 0 #999}
-.card.handoff-target{outline:2px solid #f08a24;outline-offset:2px}
+.card.working .screen{animation:flick 1.1s steps(1) infinite}
+@keyframes flick{0%{background:#5ad0ff}20%{background:#9ff0c4}45%{background:#3d9bd6}70%{background:#d6f5ff}100%{background:#5ad0ff}}
+.card.handoff-target{animation:glow 1s ease-in-out infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 2px #f08a24)}to{filter:drop-shadow(0 0 8px #f08a24)}}
 .nm{position:absolute;left:0;right:0;top:84px;height:30px;display:flex;align-items:center;justify-content:center;
   text-align:center;font-size:12px;font-weight:700;line-height:1.15;padding:0 2px;word-break:break-all}
 .ttl{position:absolute;left:50%;top:115px;transform:translateX(-50%);font-size:10px;color:#fff;border-radius:4px;padding:0 6px;font-weight:700;white-space:nowrap;line-height:15px}
@@ -89,7 +91,8 @@ h1{margin:0;font-size:24px}
 .leg{transform-origin:50% 0;display:none}
 .card.away .leg{display:block}
 .rb .body{transform-origin:50% 100%}
-.card.idle .rb,.card.idle .rb *{animation:none!important}
+.card.idle .rb .body{animation:breathe 3.4s ease-in-out infinite}
+@keyframes breathe{50%{transform:scaleY(1.035)}}
 .card.working .arm.l{animation:typeL .36s ease-in-out infinite}
 .card.working .arm.r{animation:typeL .36s ease-in-out infinite .18s}
 @keyframes typeL{0%,100%{transform:rotate(18deg)}50%{transform:rotate(-26deg)}}
@@ -116,10 +119,5 @@ h1{margin:0;font-size:24px}
 .card.talking .bubble{display:block;animation:pop .25s ease-out}
 @keyframes pop{from{transform:translate(calc(-50% + var(--bx, 0px)), var(--by, 0px)) scale(.4)}}
 body.frozen *{animation-play-state:paused!important}
-@media (prefers-reduced-motion:reduce){
-  .card.working .arm.l,.card.working .arm.r,.card.working .head,
-  .card.walking .rb,.card.walking .leg.l,.card.walking .leg.r,
-  .card.walking .arm.l,.card.walking .arm.r,.card.talking .arm.r,
-  .card.talking .bubble{animation:none}
-}
+@media (prefers-reduced-motion:reduce){.demo-badge{animation:none}}
 body.frozen .bubble,body.frozen .card.talking .bubble{animation:none!important}
