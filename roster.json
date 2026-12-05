@@ -1,0 +1,276 @@
+{
+ "zones": [
+  {
+   "zone": "ceo",
+   "zoneName": "總經理室",
+   "members": [
+    {
+     "name": "總經理",
+     "title": "總經理"
+    }
+   ]
+  },
+  {
+   "zone": "direct",
+   "zoneName": "總經理直屬",
+   "members": [
+    {
+     "name": "排程官",
+     "title": "顧問"
+    },
+    {
+     "name": "市場開發專員",
+     "title": "顧問"
+    },
+    {
+     "name": "平台寫手",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d01",
+   "zoneName": "01 課程筆記部",
+   "members": [
+    {
+     "name": "課程筆記部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "課程筆記整理員",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d02",
+   "zoneName": "02 行銷推廣部",
+   "members": [
+    {
+     "name": "行銷推廣部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "網站經營部主管",
+     "title": "部門主管",
+     "team": "網站經營部"
+    },
+    {
+     "name": "社群經營部主管",
+     "title": "部門主管",
+     "team": "社群經營部"
+    },
+    {
+     "name": "YT經營部主管",
+     "title": "部門主管",
+     "team": "YT經營部"
+    },
+    {
+     "name": "動態提示詞工程師",
+     "title": "顧問",
+     "team": "YT經營部"
+    },
+    {
+     "name": "短影音腳本寫手",
+     "title": "顧問",
+     "team": "YT經營部"
+    },
+    {
+     "name": "分鏡導演",
+     "title": "顧問",
+     "team": "YT經營部"
+    },
+    {
+     "name": "視覺設計師",
+     "title": "顧問",
+     "team": "YT經營部"
+    },
+    {
+     "name": "數據分析師",
+     "title": "顧問",
+     "team": "社群經營部"
+    },
+    {
+     "name": "成長策略師",
+     "title": "顧問",
+     "team": "網站經營部"
+    },
+    {
+     "name": "點子王",
+     "title": "顧問",
+     "team": "社群經營部"
+    }
+   ]
+  },
+  {
+   "zone": "d03",
+   "zoneName": "03 個案輔導部",
+   "members": [
+    {
+     "name": "個案輔導部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "個案分析員",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d04",
+   "zoneName": "04 財務稅務部",
+   "members": [
+    {
+     "name": "財務稅務部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "財務行政助理",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d05",
+   "zoneName": "05 課程製作部",
+   "members": [
+    {
+     "name": "課程製作部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "課程教學設計師",
+     "title": "顧問"
+    },
+    {
+     "name": "課程發想顧問",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d06",
+   "zoneName": "06 客服行政部",
+   "members": [
+    {
+     "name": "客服行政部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "私訊管家",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d07",
+   "zoneName": "07 APP製作部",
+   "members": [
+    {
+     "name": "APP製作部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "工程師",
+     "title": "顧問"
+    },
+    {
+     "name": "治理審查員",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d08",
+   "zoneName": "08 影音製作部",
+   "members": [
+    {
+     "name": "影音製作部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "影片剪輯加料",
+     "title": "顧問"
+    },
+    {
+     "name": "影片生成專員",
+     "title": "顧問"
+    },
+    {
+     "name": "數字人-課程",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d09",
+   "zoneName": "09 綜合採購部門",
+   "members": [
+    {
+     "name": "綜合採購部門主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "蝦皮專員",
+     "title": "顧問"
+    },
+    {
+     "name": "知名購物網站專員",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "d10",
+   "zoneName": "10 聖經靈修部",
+   "members": [
+    {
+     "name": "聖經靈修部主管",
+     "title": "部門主管"
+    },
+    {
+     "name": "中文和合本聖經專員",
+     "title": "顧問"
+    },
+    {
+     "name": "聖經原文解析專員",
+     "title": "顧問"
+    },
+    {
+     "name": "聖經背景專員",
+     "title": "顧問"
+    },
+    {
+     "name": "英文聖經專員",
+     "title": "顧問"
+    }
+   ]
+  },
+  {
+   "zone": "assistant",
+   "zoneName": "特別助理",
+   "members": [
+    {
+     "name": "Claude Code",
+     "title": "特別助理"
+    },
+    {
+     "name": "Codex",
+     "title": "特別助理"
+    },
+    {
+     "name": "個人助理",
+     "title": "顧問"
+    },
+    {
+     "name": "第二大腦顧問",
+     "title": "顧問"
+    },
+    {
+     "name": "X熱門雷達",
+     "title": "特別助理"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 辦公室儀表板</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="title-row">
+    <h1>🏢 AI 辦公室儀表板</h1>
+    <div id="demoBadge" class="demo-badge" hidden>示範資料</div>
+  </div>
+  <div class="meta-row">
+    <span id="updatedAt">資料時間：—</span>
+    <span id="fetchedAt">最後讀取：—</span>
+    <span id="counts"></span>
+    <span id="statusFile"></span>
+  </div>
+  <div class="legend" aria-label="圖例">
+    <span class="lg"><i class="dot working"></i>工作中（敲鍵盤、螢幕閃爍）</span>
+    <span class="lg"><i class="dot handoff"></i>交接中（走到對方桌邊並說話）</span>
+    <span class="lg"><i class="dot idle"></i>待命（坐在座位上）</span>
+    <span class="lg"><b class="tag boss">主管</b>部門主管</span>
+    <span class="lg"><b class="tag adv">顧問</b>顧問</span>
+    <span class="lg"><b class="tag asst">特助</b>特別助理</span>
+    <span class="lg"><b class="tag ceo">總經理</b></span>
+  </div>
+  <div id="msg" class="msg" hidden></div>
+</header>
+<main id="office" aria-live="polite"></main>
+<noscript>請開啟 JavaScript 以顯示儀表板。</noscript>
+<script src="app.js"></script>
+</body>
+</html>

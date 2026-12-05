@@ -1,0 +1,69 @@
+{
+ "demo": true,
+ "updatedAt": "2026-12-05T10:00:00+08:00",
+ "statuses": [
+  {
+   "name": "影片剪輯加料",
+   "state": "working",
+   "note": "剪片"
+  },
+  {
+   "name": "私訊管家",
+   "state": "working",
+   "note": "回訊息"
+  },
+  {
+   "name": "財務稅務部主管",
+   "state": "working",
+   "note": "看帳"
+  },
+  {
+   "name": "課程筆記整理員",
+   "state": "handoff",
+   "to": "課程筆記部主管",
+   "say": "主管，筆記整理好了！"
+  },
+  {
+   "name": "個案分析員",
+   "state": "handoff",
+   "to": "個案輔導部主管",
+   "say": "分析報告請過目"
+  },
+  {
+   "name": "APP製作部主管",
+   "state": "handoff",
+   "to": "總經理",
+   "say": "報告總經理，做完了！"
+  },
+  {
+   "name": "YT經營部主管",
+   "state": "handoff",
+   "to": "總經理",
+   "say": "本週影片已排定"
+  },
+  {
+   "name": "工程師",
+   "state": "handoff",
+   "to": "治理審查員",
+   "say": "程式做完，請審查！"
+  },
+  {
+   "name": "分鏡導演",
+   "state": "handoff",
+   "to": "YT經營部主管",
+   "say": "分鏡完成了！"
+  },
+  {
+   "name": "英文聖經專員",
+   "state": "handoff",
+   "to": "聖經靈修部主管",
+   "say": "譯本比對完成"
+  },
+  {
+   "name": "排程官",
+   "state": "handoff",
+   "to": "總經理",
+   "say": "報告總經理，行程已排好！"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "demo": true,
+ "updatedAt": "2026-12-05T10:00:00+08:00",
+ "statuses": [
+  {
+   "name": "課程筆記整理員",
+   "state": "working",
+   "note": "整理筆記"
+  },
+  {
+   "name": "網站經營部主管",
+   "state": "working",
+   "note": "看流量"
+  },
+  {
+   "name": "數據分析師",
+   "state": "working",
+   "note": "跑報表"
+  },
+  {
+   "name": "短影音腳本寫手",
+   "state": "working",
+   "note": "寫腳本"
+  },
+  {
+   "name": "視覺設計師",
+   "state": "working",
+   "note": "做封面"
+  },
+  {
+   "name": "個案分析員",
+   "state": "working",
+   "note": "分析中"
+  },
+  {
+   "name": "財務行政助理",
+   "state": "working",
+   "note": "對帳"
+  },
+  {
+   "name": "課程教學設計師",
+   "state": "working",
+   "note": "排大綱"
+  },
+  {
+   "name": "私訊管家",
+   "state": "working",
+   "note": "回訊息"
+  },
+  {
+   "name": "治理審查員",
+   "state": "working",
+   "note": "審查中"
+  },
+  {
+   "name": "影片剪輯加料",
+   "state": "working",
+   "note": "剪片"
+  },
+  {
+   "name": "蝦皮專員",
+   "state": "working",
+   "note": "比價"
+  },
+  {
+   "name": "中文和合本聖經專員",
+   "state": "working",
+   "note": "查經文"
+  },
+  {
+   "name": "Codex",
+   "state": "working",
+   "note": "寫程式"
+  },
+  {
+   "name": "分鏡導演",
+   "state": "handoff",
+   "to": "YT經營部主管",
+   "say": "主管，分鏡完成了！"
+  },
+  {
+   "name": "APP製作部主管",
+   "state": "handoff",
+   "to": "總經理",
+   "say": "報告總經理，APP 進度正常！"
+  },
+  {
+   "name": "工程師",
+   "state": "handoff",
+   "to": "治理審查員",
+   "say": "程式做完，請審查！"
+  },
+  {
+   "name": "排程官",
+   "state": "handoff",
+   "to": "總經理",
+   "say": "報告總經理，行程已排好！"
+  }
+ ]
+}
