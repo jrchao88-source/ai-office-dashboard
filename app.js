@@ -1,5 +1,6 @@
 (() => {
 'use strict';
+const BUILD = 'idle-still-20261205';
 
 // ---------- 參數 ----------
 const params = new URLSearchParams(location.search);
