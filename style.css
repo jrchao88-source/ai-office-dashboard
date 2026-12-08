@@ -1,6 +1,6 @@
 :root{
   --ink:#24323f; --muted:#6b7c8c;
-  --boss:#e0a526; --adv:#3b82c4; --asst:#8b5cc7; --ceo:#c8423b; --other:#7b8794;
+  --boss:#8f6400; --adv:#2f6fae; --asst:#8b5cc7; --ceo:#c8423b; --other:#7b8794;
 }
 *{box-sizing:border-box}
 html,body{margin:0}

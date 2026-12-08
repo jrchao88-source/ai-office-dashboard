@@ -17,7 +17,7 @@ const GO = 2.5, TALK = 4, BACK = 2.5, REST = 2, CYCLE = GO + TALK + BACK + REST;
 const STAGGER = 0.3;
 
 const $ = (id) => document.getElementById(id);
-const ROLE = { '總經理': 'ceo', '部門主管': 'boss', '顧問': 'adv', '特別助理': 'asst' };
+const ROLE = { '總經理': 'ceo', '部門主管': 'boss', '員工': 'adv', '特別助理': 'asst' };
 const COLORS = {
   ceo:   ['#d9615a', '#a8322c', '#ffd25a'],
   boss:  ['#f0c14b', '#c79a1f', '#fff'],
