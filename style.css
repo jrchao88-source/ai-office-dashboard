@@ -22,19 +22,19 @@ h1{margin:0;font-size:24px}
   animation:pulse 2s ease-in-out infinite;
 }
 @keyframes pulse{50%{transform:scale(1.05)}}
-.meta-row{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:4px}
-.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin-top:6px;align-items:center}
+.meta-row{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:4px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:6px;align-items:center}
 .lg{display:inline-flex;align-items:center;gap:5px}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
 .dot.working{background:#2fb36b}.dot.handoff{background:#f08a24}.dot.idle{background:#9aa7b4}
-.tag{display:inline-block;font-size:10px;color:#fff;border-radius:4px;padding:1px 5px;font-weight:700}
+.tag{display:inline-block;font-size:14px;color:#fff;border-radius:4px;padding:1px 5px;font-weight:700}
 .tag.boss{background:var(--boss)}.tag.adv{background:var(--adv)}.tag.asst{background:var(--asst)}.tag.ceo{background:var(--ceo)}
-.msg{margin-top:6px;background:#fff3cd;border:1px solid #e6c65c;border-radius:6px;padding:5px 10px;font-size:13px}
+.msg{margin-top:6px;background:#fff3cd;border:1px solid #e6c65c;border-radius:6px;padding:5px 10px;font-size:14px}
 
-#office{display:flex;flex-wrap:wrap;gap:12px;padding:8px 14px 24px;align-items:flex-start;overflow:visible}
+#office{display:flex;flex-wrap:wrap;gap:8px;padding:6px 14px 8px;align-items:flex-start;overflow:visible}
 .zone{
   background:rgba(255,255,255,.72);border:2px solid #b9c6d3;border-top:6px solid #7d93aa;
-  border-radius:10px;padding:6px 10px 10px;max-width:100%;overflow:visible;
+  border-radius:10px;padding:2px 24px 4px;max-width:100%;overflow:visible;
 }
 .zone h2{margin:0;font-size:15px;color:#2d4258;position:relative;z-index:2;line-height:1.4}
 .zone.z-ceo{background:linear-gradient(#fbf1dc,#f3e0b8);border-color:#b98a3a;border-top-color:#a8402f;padding-inline:28px}
@@ -43,15 +43,19 @@ h1{margin:0;font-size:24px}
 .zone.z-direct h2{color:#5a3a1a}
 .zone.z-assistant{border-top-color:var(--asst)}
 .zone.z-d02{border-top-color:#e07b39}
-.desks{display:flex;flex-wrap:wrap;gap:4px 12px;padding-top:56px}
-.d02-wrap{padding-top:44px}
-.team{border:1px dashed #98a9ba;border-radius:8px;padding:2px 6px 4px;background:rgba(255,255,255,.5)}
-.team>.tl{font-size:11px;font-weight:700;color:#c25f1c;margin:0 0 2px}
+.desks{display:flex;flex-wrap:wrap;gap:4px 12px;padding-top:22px}
+.zone.z-d10 .desks{column-gap:30px}
+.d02-wrap .team>.desks{padding-top:0}
+.d02-wrap>.desks{padding-top:18px}
+/* 行銷推廣部排在總經理室旁邊，大螢幕才能一頁看完 */
+.zone{order:2}.zone.z-ceo{order:0}.zone.z-d02{order:1}
+.team{border:1px dashed #98a9ba;border-radius:8px;padding:0 6px 2px;background:rgba(255,255,255,.5)}
+.team>.tl{font-size:14px;font-weight:700;color:#c25f1c;margin:0;line-height:1.2}
 .team>.desks{gap:4px 12px}
 .d02-wrap{display:flex;flex-wrap:wrap;gap:8px}
 
 /* ---- desk card ---- */
-.card{position:relative;width:108px;height:142px;z-index:1;flex:0 0 auto}
+.card{position:relative;width:108px;height:138px;z-index:1;flex:0 0 auto}
 .card.away{z-index:50}
 .chair{position:absolute;left:30px;top:22px;width:48px;height:34px;border-radius:14px 14px 8px 8px;background:#566a7e;z-index:0}
 .seat{position:absolute;left:32px;top:2px;width:44px;height:56px;z-index:1}
@@ -74,12 +78,12 @@ h1{margin:0;font-size:24px}
 @keyframes flick{0%{background:#5ad0ff}20%{background:#9ff0c4}45%{background:#3d9bd6}70%{background:#d6f5ff}100%{background:#5ad0ff}}
 .card.handoff-target{animation:glow 1s ease-in-out infinite alternate}
 @keyframes glow{from{filter:drop-shadow(0 0 2px #f08a24)}to{filter:drop-shadow(0 0 8px #f08a24)}}
-.nm{position:absolute;left:0;right:0;top:84px;height:30px;display:flex;align-items:center;justify-content:center;
-  text-align:center;font-size:12px;font-weight:700;line-height:1.15;padding:0 2px;word-break:break-all}
-.ttl{position:absolute;left:50%;top:115px;transform:translateX(-50%);font-size:10px;color:#fff;border-radius:4px;padding:0 6px;font-weight:700;white-space:nowrap;line-height:15px}
+.nm{position:absolute;left:0;right:0;top:82px;height:20px;display:flex;align-items:center;justify-content:center;
+  text-align:center;font-size:14px;font-weight:700;line-height:1.15;padding:0 2px;white-space:nowrap}
+.ttl{position:absolute;left:50%;top:102px;transform:translateX(-50%);font-size:14px;color:#fff;border-radius:4px;padding:0 6px;font-weight:700;white-space:nowrap;line-height:19px}
 .card.boss .ttl{background:var(--boss)}.card.adv .ttl{background:var(--adv)}.card.asst .ttl{background:var(--asst)}
 .card.ceo .ttl{background:var(--ceo)}.card.other .ttl{background:var(--other)}
-.note{position:absolute;left:2px;right:2px;top:130px;font-size:10px;text-align:center;color:#1d7a47;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:12px;font-weight:600}
+.note{position:absolute;left:2px;right:2px;top:122px;font-size:14px;text-align:center;color:#1d7a47;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:16px;font-weight:600}
 .card.handoff .note{color:#c4690c}
 .state-dot{position:absolute;right:4px;top:2px;width:10px;height:10px;border-radius:50%;background:#9aa7b4;z-index:4;border:1px solid #fff}
 .card.working .state-dot{background:#2fb36b}.card.handoff .state-dot{background:#f08a24}
@@ -111,7 +115,7 @@ h1{margin:0;font-size:24px}
   position:absolute;left:50%;bottom:62px;z-index:9;
   transform:translate(calc(-50% + var(--bx, 0px)), var(--by, 0px));
   background:#fff;border:2px solid #f08a24;border-radius:12px;padding:4px 9px;
-  font-size:12px;font-weight:600;line-height:1.3;width:max-content;max-width:150px;text-align:center;
+  font-size:14px;font-weight:600;line-height:1.3;width:max-content;max-width:170px;text-align:center;
   box-shadow:0 3px 8px rgba(0,0,0,.25);display:none;color:#222;
   pointer-events:none;
 }
