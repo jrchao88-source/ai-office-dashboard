@@ -6,7 +6,8 @@
    "members": [
     {
      "name": "總經理",
-     "title": "總經理"
+     "title": "總經理",
+     "id": "77746d6d-dbb0-4f77-b33e-873dd8a9769c"
     }
    ]
   },
@@ -16,11 +17,13 @@
    "members": [
     {
      "name": "課程筆記部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "37a9f75b-59b8-425f-8cd8-fd657e4fa0ec"
     },
     {
      "name": "課程筆記整理員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "ba8e697a-4ef7-4029-93d6-dd0903835bc7"
     }
    ]
   },
@@ -30,72 +33,74 @@
    "members": [
     {
      "name": "行銷推廣部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "2fa85ed2-7290-4bc8-a6fe-8b0fcfe8cc5d"
     },
     {
      "name": "網站經營部主管",
      "title": "部門主管",
-     "team": "網站經營部"
-    },
-    {
-     "name": "社群經營部主管",
-     "title": "部門主管",
-     "team": "社群經營部"
-    },
-    {
-     "name": "YT經營部主管",
-     "title": "部門主管",
-     "team": "YT經營部"
-    },
-    {
-     "name": "動態提示詞工程師",
-     "title": "顧問",
-     "team": "YT經營部"
-    },
-    {
-     "name": "短影音腳本寫手",
-     "title": "顧問",
-     "team": "YT經營部"
-    },
-    {
-     "name": "分鏡導演",
-     "title": "顧問",
-     "team": "YT經營部"
-    },
-    {
-     "name": "視覺設計師",
-     "title": "顧問",
-     "team": "YT經營部"
-    },
-    {
-     "name": "數據分析師",
-     "title": "顧問",
-     "team": "社群經營部"
+     "team": "網站經營部",
+     "id": "6b42dd05-d07a-4e7b-adc3-f50e72080323"
     },
     {
      "name": "成長策略師",
      "title": "顧問",
-     "team": "網站經營部"
+     "team": "網站經營部",
+     "id": "8b859bac-28a8-4d4a-868e-ff7efecb5c2e"
+    },
+    {
+     "name": "社群經營部主管",
+     "title": "部門主管",
+     "team": "社群經營部",
+     "id": "ae6ccabe-753a-4c34-b7f4-0618d59efd45"
+    },
+    {
+     "name": "數據分析師",
+     "title": "顧問",
+     "team": "社群經營部",
+     "id": "340dcf45-412b-4d5b-b6fb-c650bc797376"
     },
     {
      "name": "點子王",
      "title": "顧問",
-     "team": "社群經營部"
-    },
-    {
-     "name": "市場開發專員",
-     "title": "顧問",
-     "team": "網站經營部"
+     "team": "社群經營部",
+     "id": "16555f41-fcf2-4813-b16f-2017ca882814"
     },
     {
      "name": "排程官",
      "title": "顧問",
-     "team": "社群經營部"
+     "team": "社群經營部",
+     "id": "f33b71fa-5416-43e9-887d-baba765ee158"
     },
     {
      "name": "平台寫手",
      "title": "顧問",
-     "team": "社群經營部"
+     "team": "社群經營部",
+     "id": "2089d932-37b0-424e-bee3-04e4c34baf02"
+    },
+    {
+     "name": "視覺設計師",
+     "title": "顧問",
+     "team": "社群經營部",
+     "id": "1520f6a4-4e26-49c4-ba9b-06a7056b3c97"
+    },
+    {
+     "name": "YT經營部主管",
+     "title": "部門主管",
+     "team": "YT經營部",
+     "id": "c9d76af3-dcb4-430a-bfb9-85bef91b161f"
+    },
+    {
+     "name": "YT情報蒐集專員",
+     "title": "顧問",
+     "team": "YT經營部",
+     "id": "21c12de1-ae3b-4eee-8c8f-5395a866501c"
+    },
+    {
+     "name": "YT政策顧問",
+     "title": "顧問",
+     "team": "YT經營部",
+     "id": "56e3a6f7-dcac-43c4-a65a-5804f0e7d947"
     }
    ]
   },
@@ -105,11 +110,13 @@
    "members": [
     {
      "name": "個案輔導部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "96a74669-cbdb-4b0f-9252-8fb7a2a841b0"
     },
     {
      "name": "個案分析員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "f7232392-adc1-492e-bd45-51ac62cc5db4"
     }
    ]
   },
@@ -119,11 +126,13 @@
    "members": [
     {
      "name": "財務稅務部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "fef71a48-5181-460e-92c0-737163093465"
     },
     {
      "name": "財務行政助理",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "181844ce-195d-4db5-8d65-951fb8f9c957"
     }
    ]
   },
@@ -133,15 +142,23 @@
    "members": [
     {
      "name": "課程製作部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "45985be8-c139-4d08-ad90-3a60b5c41e59"
     },
     {
      "name": "課程教學設計師",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "2dcb9c71-7a6d-48e9-a6ef-a5b3e42623b4"
     },
     {
      "name": "課程發想顧問",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "93e6f4cd-44cd-4428-8b7e-84104770352e"
+    },
+    {
+     "name": "Content CMO",
+     "title": "顧問",
+     "id": "15ff919e-1d8b-4a45-a511-1d2f4e757857"
     }
    ]
   },
@@ -151,11 +168,13 @@
    "members": [
     {
      "name": "客服行政部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "a64b5213-873f-4950-ae41-990d33eaac1c"
     },
     {
      "name": "私訊管家",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "d83e2fb2-1def-4558-a3bc-fa0e939e1b5d"
     }
    ]
   },
@@ -165,15 +184,18 @@
    "members": [
     {
      "name": "APP製作部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "d638a761-4e10-4663-83ff-a11261af3456"
     },
     {
      "name": "工程師",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "a5eeca09-45dd-4ba8-81fb-d926895cd0b0"
     },
     {
      "name": "治理審查員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "f87677c1-68b1-41ee-a4f1-9f1a3b3331e4"
     }
    ]
   },
@@ -183,19 +205,38 @@
    "members": [
     {
      "name": "影音製作部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "02fd0a41-a815-4bdf-8e9e-6ea9925cc9cc"
     },
     {
      "name": "影片剪輯加料",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "e477dd16-a5ec-4d6e-9936-9b4288abca57"
     },
     {
      "name": "影片生成專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "59b8b673-9313-4240-813a-20188d945ba0"
     },
     {
-     "name": "數字人-課程",
-     "title": "顧問"
+     "name": "數字人-課程專員",
+     "title": "顧問",
+     "id": "1e61d6a3-0799-44a7-9609-6a1e28b2a4d2"
+    },
+    {
+     "name": "短影音腳本寫手",
+     "title": "顧問",
+     "id": "1e82af88-aa57-470a-bec3-1e2a31a33b22"
+    },
+    {
+     "name": "分鏡導演",
+     "title": "顧問",
+     "id": "317cb78e-1085-4e49-8e1f-7281245a7612"
+    },
+    {
+     "name": "動態提示詞工程師",
+     "title": "顧問",
+     "id": "9b000050-f93b-4784-a292-2eff4cfb9175"
     }
    ]
   },
@@ -205,15 +246,18 @@
    "members": [
     {
      "name": "綜合採購部門主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "2f2abd1c-3fde-4e3b-9807-e2c42bbc0231"
     },
     {
      "name": "蝦皮專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "096eb467-ab47-42e8-8795-b6ae8cbb7a37"
     },
     {
      "name": "知名購物網站專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "588cccfa-b344-4e28-8953-bb0cb6badf22"
     }
    ]
   },
@@ -223,23 +267,28 @@
    "members": [
     {
      "name": "聖經靈修部主管",
-     "title": "部門主管"
+     "title": "部門主管",
+     "id": "deb9883d-171b-4ca9-970d-f330efd53d03"
     },
     {
      "name": "中文和合本聖經專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "d366f402-c067-4c9c-95cf-d6fad69d6411"
     },
     {
      "name": "聖經原文解析專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "2b7e367a-3475-4b75-a5cb-5b78a0d23344"
     },
     {
      "name": "聖經背景專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "ee7a7d0c-ca7c-4d50-8993-c7dbbe5335b0"
     },
     {
      "name": "英文聖經專員",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "0fed2ebf-b67f-4f03-aa33-8fe80bb71721"
     }
    ]
   },
@@ -248,24 +297,61 @@
    "zoneName": "特別助理",
    "members": [
     {
-     "name": "Claude Code",
-     "title": "特別助理"
+     "name": "Claude/Claude Code",
+     "title": "特別助理",
+     "id": "0a72015c-3f11-4c31-8bda-90a1b0dad73d"
     },
     {
-     "name": "Codex",
-     "title": "特別助理"
+     "name": "GPT/Codex",
+     "title": "特別助理",
+     "id": "fa0f778a-6355-4e85-9c82-1d117f1f1086"
     },
     {
      "name": "個人助理",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "ac3f1bd3-ae4c-46d1-9d5d-82b652116787"
+    },
+    {
+     "name": "市場開發專員",
+     "title": "顧問",
+     "id": "c16543ae-5cf7-48ca-8d07-ac923595471c"
+    },
+    {
+     "name": "AI Studio提問員",
+     "title": "特別助理",
+     "id": "ff0ba12f-d0f6-4e82-94f5-b44d30717ec6"
     },
     {
      "name": "第二大腦顧問",
-     "title": "顧問"
+     "title": "顧問",
+     "id": "596312d6-372b-4481-a1b5-c7f8d3e320f4"
+    }
+   ]
+  },
+  {
+   "zone": "newbot",
+   "zoneName": "新增機器人",
+   "members": [
+    {
+     "name": "設計機器人",
+     "title": "顧問",
+     "id": "e21a8e99-d5b0-41d2-870a-5edcb1a92696"
+    }
+   ]
+  },
+  {
+   "zone": "nosection",
+   "zoneName": "未分區",
+   "members": [
+    {
+     "name": "Tango",
+     "title": "顧問",
+     "id": "5b581879-97de-4f6d-9707-ac218bd90862"
     },
     {
-     "name": "X熱門雷達",
-     "title": "特別助理"
+     "name": "Ziggy",
+     "title": "顧問",
+     "id": "122f06de-dc6c-4c54-ae5a-a2c3fe81c5cb"
     }
    ]
   }
