@@ -338,22 +338,6 @@
      "id": "e21a8e99-d5b0-41d2-870a-5edcb1a92696"
     }
    ]
-  },
-  {
-   "zone": "nosection",
-   "zoneName": "未分區",
-   "members": [
-    {
-     "name": "Tango",
-     "title": "顧問",
-     "id": "5b581879-97de-4f6d-9707-ac218bd90862"
-    },
-    {
-     "name": "Ziggy",
-     "title": "顧問",
-     "id": "122f06de-dc6c-4c54-ae5a-a2c3fe81c5cb"
-    }
-   ]
   }
  ]
 }
