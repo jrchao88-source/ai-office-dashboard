@@ -256,11 +256,31 @@ async function loadStatus() {
   }
 }
 
+// 名單（roster.json）每 30 秒重讀一次；內容有變（新增、刪除、換部門）才重畫辦公室
+const ROSTER_POLL_MS = 30000;
+let rosterText = null;
+
+async function reloadRoster() {
+  try {
+    const r = await fetch(`roster.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) return;
+    const text = await r.text();
+    if (text === rosterText) return;
+    const roster = JSON.parse(text);   // 壞掉的檔案會丟錯，保留目前畫面
+    rosterText = text;
+    handoffs = [];
+    workingMap = new Map();
+    buildOffice(roster);
+    await loadStatus();
+  } catch (e) { /* 讀不到就先保留目前的辦公室 */ }
+}
+
 async function init() {
   try {
     const r = await fetch(`roster.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    buildOffice(await r.json());
+    rosterText = await r.text();
+    buildOffice(JSON.parse(rosterText));
   } catch (e) {
     showMsg(`無法讀取 roster.json（${e.message}）。請用 python3 -m http.server 8000 預覽。`);
     return;
@@ -268,7 +288,10 @@ async function init() {
   await loadStatus();
   t0 = performance.now();
   requestAnimationFrame(frame);
-  if (freeze === null) setInterval(loadStatus, POLL_MS);
+  if (freeze === null) {
+    setInterval(loadStatus, POLL_MS);
+    setInterval(reloadRoster, ROSTER_POLL_MS);
+  }
 }
 init();
 })();
